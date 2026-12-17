@@ -167,6 +167,7 @@ TradeStream is decision support. A human analyst makes the final call on every f
 
 ---
 
-## Author
+## Team
 
-**Aryan Satam** · [GitHub](https://github.com/AryanSatam10)
+- **Prasiddhi Agarwal**: [GitHub](https://github.com/PrasiddhiA)
+- **Aryan Satam**: [GitHub](https://github.com/AryanSatam10)
